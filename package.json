@@ -1,0 +1,23 @@
+{
+  "name": "@youram470-art/grokimagine15-ai",
+  "version": "0.1.0",
+  "description": "GitHub Packages metadata helper for Grok Imagine 1.5 at https://grokimagine15.ai.",
+  "homepage": "https://grokimagine15.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/youram470-art/grokimagine15-ai-github-npm.git"
+  },
+  "bugs": {
+    "url": "https://github.com/youram470-art/grokimagine15-ai-github-npm/issues"
+  },
+  "license": "MIT",
+  "main": "index.js",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
